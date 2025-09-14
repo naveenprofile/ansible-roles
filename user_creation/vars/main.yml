@@ -1,0 +1,12 @@
+#SPDX-License-Identifier: MIT-0
+---
+# vars file for user_creation
+user:
+  name: Naveen
+  uid: 1040
+  gid: 1000
+  append: yes
+  state: present
+  create_home: yes
+  ssh_key: "id_rsa.pub"
+  
